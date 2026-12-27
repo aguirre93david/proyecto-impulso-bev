@@ -1,0 +1,40 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Configuración local sensible
+config/config.local.yaml
+
+# Almacenamiento de datos (voluminosos / datos intermedios y procesados)
+data/
+
+# Salidas generadas
+outputs/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secretos y configuraciones locales adicionales
+.env
+.env.*
+*.local.yaml
+*.local.yml
+*.local.json
+
+# Datos pesados y entregables binarios
+*.parquet
+*.pbix
+*.pbit
+*.db
+*.duckdb
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.vscode/
+Thumbs.db
+desktop.ini

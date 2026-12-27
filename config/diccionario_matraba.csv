@@ -1,0 +1,70 @@
+numero,nombre,longitud,start,end,tipo_dato,formato,descripcion
+1,FEC_MATRICULA,8,0,8,CHAR(8),DATE. Formato: DDMMYYYY,Fecha de matriculación del vehículos
+2,COD_CLASE_MAT,1,8,9,CHAR(1),(Ver anexo I),Código de clase de matrícula
+3,FEC_TRAMITACION,8,9,17,CHAR(8),DATE. Formato: DDMMYYYY,Fecha de tramitación que corresponde con la fecha de transferencia del vehículo
+4,MARCA_ITV,30,17,47,CHAR(30),,Descripción de la marca del vehículo
+5,MODELO_ITV,22,47,69,CHAR(22),,Modelo del vehículo
+6,COD_PROCEDENCIA_ITV,1,69,70,CHAR(1),(Ver anexo I),Código de la procedencia del vehículo
+7,BASTIDOR_ITV,21,70,91,CHAR(21),,Ocho primeros caracteres del Bastidor del vehículo. El resto se completa con *
+8,COD_TIPO,2,91,93,CHAR(2),(Ver anexo I),Código del tipo de vehículo
+9,COD_PROPULSION_ITV,1,93,94,CHAR(1),(Ver anexo I),Código del tipo de propulsión
+10,CILINDRADA_ITV,5,94,99,CHAR(5),"DECIMAL(5,0), FORMAT 'ZZZZ9'",Cilindrada del vehículo
+11,POTENCIA_ITV,6,99,105,CHAR(6),"DECIMAL(5,2), FORMAT 'ZZ9.99'","Potencia fiscal del vehículo. En CVF. Redondeado a la segunda cifra decimal (3 enteros, 2 decimales)"
+12,TARA,6,105,111,CHAR(6),"DECIMAL(7,0), FORMAT 'ZZZZ9'",Tara del vehículo (peso del vehículo). La carga útil será peso_max - tara
+13,PESO_MAX,6,111,117,CHAR(6),"DECIMAL(7,0), FORMAT 'ZZZZZ9'",Peso máximo del vehículo
+14,NUM_PLAZAS,3,117,120,CHAR(3),"INTEGER, FORMAT 'ZZ9'",Número de plazas de un vehículo
+15,IND_PRECINTO,2,120,122,CHAR(2),Valores: SI / BLANCO,Indicador de vehículo precintado
+16,IND_EMBARGO,2,122,124,CHAR(2),Valores: SI / BLANCO,Indicador de vehículo embargado
+17,NUM_TRANSMISIONES,2,124,126,CHAR(2),"INTEGER, FORMAT '99'",Número de transmisiones que ha tenido el vehículo
+18,NUM_TITULARES,2,126,128,CHAR(2),"INTEGER, FORMAT '99'",Número de titulares del vehículo
+19,LOCALIDAD_VEHICULO,24,128,152,CHAR(24),,Localidad del domicilio del vehículo
+20,COD_PROVINCIA_VEH,2,152,154,CHAR(2),(Ver anexo I),Código de la provincia donde está domiciliado el vehículo
+21,COD_PROVINCIA_MAT,2,154,156,CHAR(2),(Ver anexo I),Código de la provincia donde fue matriculado el vehículo
+22,CLAVE_TRAMITE,1,156,157,CHAR(1),(Ver anexo I),Código del trámite
+23,FEC_TRAMITE,8,157,165,CHAR(8),,Fecha en la que se realizó el trámite
+24,CODIGO_POSTAL,5,165,170,CHAR(5),"INTEGER, FORMAT '99999'",Código postal donde está domiciliado el vehículo
+25,FEC_PRIM_MATRICULACION,8,170,178,CHAR(8),DATE. Formato: DDMMYYYY,Fecha de la primera matriculación del vehículo
+26,IND_NUEVO_USADO,1,178,179,CHAR(1),N / U,Indica si el vehículo es nuevo (N) o usado (U) al momento de matriculación
+27,PERSONA_FISICA_JURIDICA,1,179,180,CHAR(1),Valores: D (Física) / X (Jurídica),Si es una persona física o jurídica el titular del vehículo
+28,CODIGO_ITV,9,180,189,CHAR(9),,Código ITV
+29,SERVICIO,3,189,192,CHAR(3),(Ver anexo I),Código de servicio del vehículo (nueva versión del campo)
+30,COD_MUNICIPIO_INE_VEH,5,192,197,CHAR(5),"INTEGER, FORMAT '99999'",Código INE del municipio del domicilio del vehículo
+31,MUNICIPIO,30,197,227,CHAR(30),,Nombre del municipio donde está domiciliado el vehículo
+32,KW_ITV,7,227,234,CHAR(7),"DECIMAL(8,2), FORMAT 'ZZZ9.99'",Potencia neta máxima en KW. Si es nulo el valor será '*******'
+33,NUM_PLAZAS_MAX,3,234,237,CHAR(3),"INTEGER, FORMAT 'ZZ9'",Número de plazas máximo de un vehículo
+34,CO2_ITV,5,237,242,CHAR(5),"SMALLINT, FORMAT 'ZZZZZ'",Emisiones CO2
+35,RENTING,1,242,243,CHAR(1),S (destinado a renting) / N o blanco (no destinado),Indica si es vehículo de renting
+36,COD_TUTELA,1,243,244,CHAR(1),N- No / S - Si / Blanco - sin especificar,Indica si un vehículo está a nombre de un titular menor de edad o con tutela
+37,COD_POSESION,1,244,245,CHAR(1),V- Venta / S - Subasta / Blanco - sin especificar,Código del tipo de posesión del vehículo (posesión por alguien distinto al titular)
+38,IND_BAJA_DEF,1,245,246,CHAR(1),(Ver anexo I),Indicador de baja definitiva del vehículo
+39,IND_BAJA_TEMP,1,246,247,CHAR(1),S - baja temporal / N o blanco - no baja,Indicador de baja temporal del vehículo
+40,IND_SUSTRACCION,1,247,248,CHAR(1),S - denunciado robado / N o blanco - no denunciado,Indicador de vehículo robado
+41,BAJA_TELEMATICA,11,248,259,CHAR(11),En desguace / blanco,Si es baja telemática 'En desguace'. En caso contrario blancos
+42,TIPO_ITV,25,259,284,CHAR(25),,Tipo del vehículo
+43,VARIANTE_ITV,25,284,309,CHAR(25),,Variante del vehículo
+44,VERSION_ITV,35,309,344,CHAR(35),,Versión del vehículo
+45,FABRICANTE_ITV,70,344,414,CHAR(70),,Fabricante del vehículo completo o completado
+46,MASA_ORDEN_MARCHA_ITV,6,414,420,CHAR(6),,Masa en orden de marcha
+47,MASA_MAXIMA_TECNICA_ADMISIBLE_ITV,6,420,426,CHAR(6),,Masa máxima técnicamente admisible
+48,CATEGORIA_HOMOLOGACION_EUROPEA_ITV,4,426,430,CHAR(4),,Categoría homologación UE
+49,CARROCERIA,4,430,434,CHAR(4),,Carrocería del vehículo
+50,PLAZAS_PIE,3,434,437,CHAR(3),FORMAT 'zz9',Número plazas de pié
+51,NIVEL_EMISIONES_EURO_ITV,8,437,445,CHAR(8),,Nivel emisiones EURO
+52,CONSUMO_WH_KM_ITV,4,445,449,CHAR(4),FORMAT 'zz9',Consumo energía eléctrica
+53,CLASIFICACION_REGLAMENTO_VEHICULOS_ITV,4,449,453,CHAR(4),,Clasificación Anexo II RD 2822
+54,CATEGORIA_VEHICULO_ELECTRICO,4,453,457,CHAR(4),BEV/PHEV/REEV/HEV,Categoría de vehículo eléctrico
+55,AUTONOMIA_VEHICULO_ELECTRICO,6,457,463,CHAR(6),,Autonomía del vehículo eléctrico
+56,MARCA_VEHICULO_BASE,30,463,493,CHAR(30),,Marca del vehículo base
+57,FABRICANTE_VEHICULO_BASE,50,493,543,CHAR(50),,Fabricante del vehículo base
+58,TIPO_VEHICULO_BASE,35,543,578,CHAR(35),,Tipo del vehículo base
+59,VARIANTE_VEHICULO_BASE,25,578,603,CHAR(25),,Variante del vehículo base
+60,VERSION_VEHICULO_BASE,35,603,638,CHAR(35),,Versión del vehículo base
+61,DISTANCIA_EJES_12_ITV,4,638,642,CHAR(4),FORMAT 'zz9',Distancia entre ejes 1-2
+62,VIA_ANTERIOR_ITV,4,642,646,CHAR(4),,Vía anterior en mm
+63,VIA_POSTERIOR_ITV,4,646,650,CHAR(4),,Vía posterior en mm
+64,TIPO_ALIMENTACION_ITV,1,650,651,CHAR(1),M / B / F,"Tipo de alimentación (M= monocombustible, B= bicombustible, F= flexicombustible)"
+65,CONTRASEÑA_HOMOLOGACION_ITV,25,651,676,CHAR(25),,Contraseña de homologación
+66,ECO_INNOVACION_ITV,1,676,677,CHAR(1),S / N / blanco,"Eco innovación (S= SI, N= NO. En blanco hasta definir por UE)"
+67,REDUCCION_ECO_ITV,4,677,681,CHAR(4),,Reducción eco UE (En blanco hasta definir por UE)
+68,CODIGO_ECO_ITV,25,681,706,CHAR(25),,Código eco UE (En blanco hasta definir por UE)
+69,FEC_PROCESO,8,706,714,CHAR(8),"DATE, FORMAT 'DDMMYYYY'","Fecha en la que grabó el proceso de la operación (matriculación, baja o transferencia)"
