@@ -38,3 +38,5 @@ __pycache__/
 .vscode/
 Thumbs.db
 desktop.ini
+
+powerbi/data/

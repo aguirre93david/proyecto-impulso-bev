@@ -1,0 +1,55 @@
+cod_provincia,provincia_nombre,ccaa_nombre
+A,Alicante / Alacant,Comunitat Valenciana
+AB,Albacete,Castilla-La Mancha
+AL,Almería,Andalucía
+AV,Ávila,Castilla y León
+B,Barcelona,Cataluña
+BA,Badajoz,Extremadura
+BI,Bizkaia,País Vasco
+BU,Burgos,Castilla y León
+C,A Coruña,Galicia
+CA,Cádiz,Andalucía
+CC,Cáceres,Extremadura
+CE,Ceuta,Ceuta
+CO,Córdoba,Andalucía
+CR,Ciudad Real,Castilla-La Mancha
+CS,Castellón / Castelló,Comunitat Valenciana
+CU,Cuenca,Castilla-La Mancha
+DS,Desconocido,Desconocido
+EX,Extranjero,Extranjero
+GC,Las Palmas,Canarias
+GI,Girona,Cataluña
+GR,Granada,Andalucía
+GU,Guadalajara,Castilla-La Mancha
+H,Huelva,Andalucía
+HU,Huesca,Aragón
+IB,Illes Balears,Illes Balears
+J,Jaén,Andalucía
+L,Lleida,Cataluña
+LE,León,Castilla y León
+LO,La Rioja,La Rioja
+LU,Lugo,Galicia
+M,Madrid,Comunidad de Madrid
+MA,Málaga,Andalucía
+ML,Melilla,Melilla
+MU,Murcia,Región de Murcia
+NA,Navarra,Comunidad Foral de Navarra
+O,Asturias,Principado de Asturias
+OU,Ourense,Galicia
+P,Palencia,Castilla y León
+PO,Pontevedra,Galicia
+S,Cantabria,Cantabria
+SA,Salamanca,Castilla y León
+SE,Sevilla,Andalucía
+SG,Segovia,Castilla y León
+SO,Soria,Castilla y León
+SS,Gipuzkoa,País Vasco
+T,Tarragona,Cataluña
+TE,Teruel,Aragón
+TF,Santa Cruz de Tenerife,Canarias
+TO,Toledo,Castilla-La Mancha
+V,Valencia / València,Comunitat Valenciana
+VA,Valladolid,Castilla y León
+VI,Araba / Álava,País Vasco
+Z,Zaragoza,Aragón
+ZA,Zamora,Castilla y León

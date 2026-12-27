@@ -2,8 +2,14 @@
 from pathlib import Path
 from collections import Counter
 from datetime import datetime
+import importlib
+import sys
 
-RUTA = Path(r"E:\Proyecto_DGT\datos_originales\Historico")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+config_module = importlib.import_module("00_config")
+
+RUTA = config_module.RUTA_ORIGEN_TXT
+ENCODING_TXT = config_module.ENCODING_TXT
 
 ARCHIVOS_A_INSPECCIONAR = [
     "export_mensual_mat_201501.txt",
@@ -25,7 +31,7 @@ def inspeccionar_archivo(nombre):
     registros = 0
     fechas_invalidas = 0
 
-    with ruta.open("r", encoding="latin-1") as archivo:
+    with ruta.open("r", encoding=ENCODING_TXT) as archivo:
         for linea in archivo:
             linea = linea.rstrip("\r\n")
 
